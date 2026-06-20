@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Amity Education Group | Global Academic Excellence</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <!-- Demo styles -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=Public+Sans:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "academic-gold": "#FFCC00",
+                        "tertiary-fixed-dim": "#ffb690",
+                        "secondary-fixed": "#ffe08b",
+                        "on-secondary-fixed-variant": "#584400",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed": "#341100",
+                        "error": "#ba1a1a",
+                        "surface-container": "#edeeef",
+                        "background": "#f8f9fa",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-fixed-variant": "#723610",
+                        "surface-container-high": "#e7e8e9",
+                        "primary": "#001e40",
+                        "secondary-container": "#fecb00",
+                        "surface-variant": "#e1e3e4",
+                        "on-primary-container": "#799dd6",
+                        "on-primary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "secondary-fixed-dim": "#f1c100",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#ffdbca",
+                        "surface-dim": "#d9dadb",
+                        "surface-tint": "#3a5f94",
+                        "heritage-navy": "#003366",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c3c6d1",
+                        "tertiary": "#381300",
+                        "on-secondary-container": "#6e5700",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-container-low": "#f3f4f5",
+                        "text-muted": "#666666",
+                        "on-tertiary": "#ffffff",
+                        "text-main": "#1A1A1A",
+                        "on-background": "#191c1d",
+                        "surface-bright": "#f8f9fa",
+                        "primary-fixed": "#d5e3ff",
+                        "on-tertiary-container": "#d8885c",
+                        "on-primary-fixed": "#001b3c",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#592300",
+                        "primary-container": "#003366",
+                        "on-surface-variant": "#43474f",
+                        "outline": "#737780",
+                        "inverse-primary": "#a7c8ff",
+                        "secondary": "#745b00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "32px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "container-max": "1280px",
+                        "stack-md": "16px",
+                        "gutter": "50px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Public Sans"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "body-md": ["Public Sans"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"],
+                        "stat-number": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "stat-number": ["55px", { "lineHeight": "48px", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+
+        .campus-grid-item {
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .campus-grid-item:hover {
+            transform: translateY(-8px);
+        }
+
+        .stat-card {
+            border: 1px solid #000000;
+        }
+
+        .campus-overlay {
+            background: linear-gradient(to top, rgba(0, 51, 102, 0.9), transparent);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-text-main re font-body-md relative overflow-x-hidden">
+
+
+                 <div class="fixed chw  bg-heritage-navy top-[30vw] flex justify-around items-center w-[100px] right-4 z-50">
+
+                    <h1 class="text-white  text-center text-lg font-bold">chairman window</h1>
+
+                 </div>
+
+
+
+    <!-- TopNavBar Navigation Shell -->
+    <nav
+        class="bg-heritage-navy dark:bg-primary text-on-primary dark:text-inverse-on-surface docked full-width top sticky z-50 border-b-2 border-academic-gold shadow-md transition-all duration-300 ease-in-out">
+        <div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+            <div class="flex items-center gap-4">
+                <img alt="Amity Education Group Logo" class="h-12 w-auto object-contain" src="./logo/grouplogo.png" />
+
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="font-label-caps text-label-caps text-academic-gold border-b-2 border-academic-gold pb-1 transition-all duration-300"
+                    href="#">Home</a>
+                <a class="font-label-caps text-label-caps text-white hover:text-academic-gold transition-colors duration-200"
+                    href="#about">About Us</a>
+                <a class="font-label-caps text-label-caps text-white hover:text-academic-gold transition-colors duration-200"
+                    href="#higher-edu">Higher Education Campuses</a>
+                <a class="font-label-caps text-label-caps text-white hover:text-academic-gold transition-colors duration-200"
+                    href="#schools">School Campuses</a>
+                <a class="font-label-caps text-label-caps text-white hover:text-academic-gold transition-colors duration-200"
+                    href="#">News</a>
+            </div>
+
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-heritage-navy border-t border-academic-gold/20 flex flex-col p-4 gap-4"
+            id="mobile-menu">
+            <a class="font-label-caps text-label-caps text-academic-gold" href="#">Home</a>
+            <hr class="border-academic-gold/10" />
+            <a class="font-label-caps text-label-caps text-white" href="#about">About Us</a>
+            <hr class="border-academic-gold/10" />
+            <a class="font-label-caps text-label-caps text-white" href="#higher-edu">Higher Education Campuses</a>
+            <hr class="border-academic-gold/10" />
+            <a class="font-label-caps text-label-caps text-white" href="#schools">School Campuses</a>
+            <hr class="border-academic-gold/10" />
+            <a class="font-label-caps text-label-caps text-white" href="#">News</a>
+        </div>
+
+
+
+
+
+
+    </nav>
+    <!-- Hero Section -->
+    <section class="relative  w-full  flex items-center overflow-hidden">
+        <div class="swiper w-full h-full  mySwiper">
+            <div class="swiper-wrapper h-full">
+                <div class="swiper-slide"><img src="./swiper/s1.jpg" alt=""></div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+    <style>
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            background: #444;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100%;
+        }
+
+        .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+
+.chw{
+    height: 5vw;
+  border-radius: 7px 0px 0px 7px;
+  width: 15vw;
+
+
+
+}
+
+
+
+@media (max-width:600px) {
+    
+}
+
+
+    </style>
+
+
+
+
+
+    <!-- About Us Section -->
+    <section class="py-section-padding bg-white" id="about">
+        <div class="max-w-container-max mx-auto px-gutter">
+            <div class="flex flex-col items-center mb-stack-lg">
+                <h2 class="font-headline-lg text-headline-lg text-heritage-navy uppercase tracking-widest mb-4">About Us
+                </h2>
+                <div class="w-24 h-1 bg-academic-gold"></div>
+            </div>
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg leading-relaxed text-on-surface-variant font-body-md">
+                <div class="space-y-4">
+                    <p>Amity Education Group over the last 30 years has established 11 universities and 25 schools in
+                        India and across the world with over 175,000 students enrolled.</p>
+                    <p>The world class campuses of Amity, spread over 1000 acres, are in India in New Delhi, Delhi NCR,
+                        Mumbai, Kolkata, Lucknow, Jaipur, Patna, Raipur, Ranchi, Gwalior and Mohali, and globally in
+                        London, New York, Singapore, Dubai, Abu Dhabi, Sharjah, San Francisco, Singapore, Amsterdam,
+                        Tashkent and South Africa.</p>
+                </div>
+                <div class="space-y-4">
+                    <p>Amity’s flagship University is ranked among the top 3% universities globally by QS and THE (the
+                        world’s leading university ranking organisations) and has set a new standard of academic
+                        excellence by becoming Asia’s only University to achieve US Regional Accreditation and by UK’s
+                        Quality Assurance Agency for Higher Education (QAA).</p>
+                    <p>Amity also has India’s leading chain of schools with 20 top-ranked schools and 5 Preschools in
+                        India in New Delhi, Delhi NCR, Mumbai, Lucknow, Mohali, Gwalior and Naya Raipur, and globally in
+                        Amsterdam, Abu Dhabi, Dubai and Sharjah that follow the British, IB and the Indian CBSE
+                        curriculum.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Stats Grid Section -->
+    <section class="py-section-padding bg-surface-container-low">
+        <div class="max-w-container-max mx-auto px-gutter">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+                <!-- Stat Item 1 -->
+                <div
+                    class="stat-card  p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">30</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Years of Excellence</span>
+                </div>
+                <!-- Stat Item 2 -->
+                <div
+                    class="stat-card bg-white p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">11</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Universities in India</span>
+                </div>
+                <!-- Stat Item 3 -->
+                <div
+                    class="stat-card bg-white p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">16</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Overseas Campuses</span>
+                </div>
+                <!-- Stat Item 4 -->
+                <div
+                    class="stat-card bg-white p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">175,000</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Students Enrolled</span>
+                </div>
+                <!-- Stat Item 5 -->
+                <div
+                    class="stat-card bg-white p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">6,000</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Global Faculty</span>
+                </div>
+                <!-- Stat Item 6 -->
+                <div
+                    class="stat-card bg-white p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">1,000</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Acres of Campus</span>
+                </div>
+                <!-- Stat Item 7 -->
+                <div
+                    class="stat-card bg-white p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">36,000</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Recent Placements</span>
+                </div>
+                <!-- Stat Item 8 -->
+                <div
+                    class="stat-card bg-white p-8 flex flex-col items-center text-center group hover:border-academic-gold transition-colors duration-300">
+                    <span
+                        class="font-stat-number text-stat-number text-heritage-navy mb-2 group-hover:text-academic-gold transition-colors">150,000</span>
+                    <span class="font-label-caps text-label-caps text-text-muted uppercase">Strong Alumni Network</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Higher Education Campuses Section -->
+    <section class="py-section-padding bg-white overflow-hidden" id="higher-edu">
+        <div class="max-w-container-max mx-auto px-gutter flex flex-col items-center text-center mb-stack-lg">
+            <h2 class="font-headline-lg text-headline-lg text-heritage-navy ">HIGHER EDUCATION CAMPUSES</h2>
+            <div class="w-48 h-1 bg-academic-gold"></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 w-full">
+            <!-- Campus Card 1 -->
+            <div class="relative group campus-grid-item aspect-[1.87] overflow-hidden">
+                <img alt="Amity Noida Campus"
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src="https://lh3.googleusercontent.com/aida/AP1WRLv19fjYmw6MECp1subEgtoY_nUnPRVY53YZxUwIlSnUcEPkDcdm1TrCinq8QZnDL2GVm_xKxn80L1dXF92P96Lwj0wMDTAzF9lMc9uNIp4VFaQdXNvvm1C_4pAoDb2hGqHMRI_SN5HhECfVRw_JxZoXtbxyp4N_xtoGh0JFclQaj4RkWVGc_ux2_hQoAaqfmKK-XnYVnkccKoPpjeDTIqTX6u9zzo7oSj6JpIiNIge08c9PiF0MMHzBlA" />
+                <div
+                    class="absolute inset-0 campus-overlay opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                    <span class="font-label-caps text-label-caps text-white">Amity Noida, India</span>
+                </div>
+            </div>
+            <!-- Campus Card 2 -->
+            <div class="relative group campus-grid-item aspect-[1.87] overflow-hidden">
+                <img alt="Amity Dubai Campus"
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src="https://lh3.googleusercontent.com/aida/AP1WRLveWaNXAytdesknbuff9RphUuOW10QnopYYrzAZ3YT_3eZMmEmGK58ALBkCWZwENDDeZ-vNBJlKuq4uIFA-bt51mWa0EwYd_Qje9Q5FULcbzU8MdK0jLtZw-tpDUX5afvZomqdisytqoKgzFNrqnOgsHGfmNMHcDWwjaztVjVlMm4jBrCSuZW38bEYAzjjaGLKiJUByXTdNEaaJu8qd1Z_qLuYzozGbihGLxHT-cqQFxgv1rALzBW8Wrfg" />
+                <div
+                    class="absolute inset-0 campus-overlay opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                    <span class="font-label-caps text-label-caps text-white">Amity Dubai</span>
+                </div>
+            </div>
+            <!-- Campus Card 3 -->
+            <div class="relative group campus-grid-item aspect-[1.87] overflow-hidden">
+                <img alt="Amity Mumbai Campus"
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src="https://lh3.googleusercontent.com/aida/AP1WRLuOsVmJGUFNOYwBooW5TbHalUTwyvd8a3yt3heuRkYVGagfThyf8MnjSZFLt8LnRazsyN8JavSVxITSeasdrqk6VZCNlCkoqQ0UzQFwO2kOKweMYRkzwUy_VArzPRrRs445tqs2CAYiv8BTcnuYXtkCs-cYrGqshfzlYqYmi1iGtUdTEUb7__xrEmBTL1xGxXvyvzb_OVmhtfQ2rv8NOnFJz_pnJLf8vMEaVXBwyoQpwnxa9We-DNUVAlk" />
+                <div
+                    class="absolute inset-0 campus-overlay opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                    <span class="font-label-caps text-label-caps text-white">Amity Mumbai, India</span>
+                </div>
+            </div>
+            <!-- Campus Card 4 -->
+            <div class="relative group campus-grid-item aspect-[1.87] overflow-hidden">
+                <img alt="Amity Gurugram Campus"
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src="https://lh3.googleusercontent.com/aida/AP1WRLulD9pdEEtWUxsyITsRMTPoMMWKEyEC8rtujbwxMHfdm6itXgtgp-2JAK0T3eGcIKnDIQVOqnmwwz4PmjnKXtVUkMIg50bY9zw_85_SQ1xSSb1Zi3IGqIuZk8YCkRqamNmX0-FDVsxVSP0mPM3xFOWDTNBbpMy981wshAUcHIBKlmAlObxNPPF5jYRgtEi8aihqZLOpjE7UEpDpurvWt1XsPl4x1sjNt2FgKenVlRbeBtHJCRtjTzC6Lbo" />
+                <div
+                    class="absolute inset-0 campus-overlay opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                    <span class="font-label-caps text-label-caps text-white">Amity Gurugram, India</span>
+                </div>
+            </div>
+            <!-- Campus Card 5 -->
+            <div class="relative group campus-grid-item aspect-[1.87] overflow-hidden">
+                <img alt="Amity London Campus"
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src="https://lh3.googleusercontent.com/aida/AP1WRLstE8fEcgy48jT652WXqW9xSLGJMhfE7vdAr-QeFKi2aWMj8HwL-NBnIMBmzVF2w8pTnWR3pIpXiXbdrYKM-mXDVixZH9J5eUdvsYJYbDTh4HCYzN0lQECptFae8rQ0F-5JRV5ijnRAmgtQCZ2zTAfqlYBHuhR_hjGyLaA-zw3Ftg7dXs1p1o82kWsa9fwNF6f3ugsc7scdPwB2QNlQD-94itqFmGqNWdI9VbHIrrUH78p-KyK6AYQQBg" />
+                <div
+                    class="absolute inset-0 campus-overlay opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                    <span class="font-label-caps text-label-caps text-white">Amity London, UK</span>
+                </div>
+            </div>
+            <!-- Campus Card 6 -->
+            <div class="relative group campus-grid-item aspect-[1.87] overflow-hidden">
+                <img alt="Amity New York Campus"
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src="https://lh3.googleusercontent.com/aida/AP1WRLvD0G1u5f1fGC7P1-HD6DP25OP9_s2280a2dahcptjk_ppjlIJqGU4sKV_-s_fLm2ZgymIMLauSkKCBWoTXnXuATh_YCF_VhNViHT2SKUVKqtX6E3u0QgZ8TNlY7H_SYofDQDxUw8WpoNz9O7_mV5zqy0XcpueKBgvWc1gMVH95RYOWo5MrzY-moAUpNGxM_jxizsZB9ii77KAN_832f5rMDqC29IBBA3b6ZU94nmsIBfGbmUGbg5no1Qg" />
+                <div
+                    class="absolute inset-0 campus-overlay opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                    <span class="font-label-caps text-label-caps text-white">Amity New York, USA</span>
+                </div>
+            </div>
+            <!-- Campus Card 7 -->
+            <div class="relative group campus-grid-item aspect-[1.87] overflow-hidden">
+                <img alt="Amity Singapore Campus"
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    src="https://lh3.googleusercontent.com/aida/AP1WRLtMNEathJZmzMja0Q9EShyJxsxjM4ivora3lZuS84r7CGIOKnTMxGzFRLmc0z2w20OC5N0sxI5rl-1d422a3eq3m6UZRqN5dMKcf0DDLzAS2j96_kK6POYOij4COuu6Q20QTNZHXNqrIfjt-6HhCEM90UH5T4wiGtHNUyRF9ci0I3DCR2xq7iDxt7veSZoH2E5X7o1Q2xdMdbLSgNjJSmq8qAeHHlBSFCNENSPFSO-hA6Ej5qpseHpcbkE" />
+                <div
+                    class="absolute inset-0 campus-overlay opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                    <span class="font-label-caps text-label-caps text-white">Amity Singapore</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- School Campuses Section -->
+    <section class="py-section-padding bg-surface-container-low" id="schools">
+        <div class="max-w-container-max mx-auto px-gutter mb-8 flex flex-col items-center text-centermb-stack-lg">
+            <h2 class="font-headline-lg text-headline-lg text-heritage-navy ">SCHOOL CAMPUSES IN INDIA AND OVERSEAS
+            </h2>
+            <div class="w-48 h-1 bg-academic-gold"></div>
+        </div>
+        <div class="max-w-container-max mx-auto px-gutter">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-gutter">
+                <!-- School 1 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity International School Noida"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLuYWg6mkZUcYCj0ivrrMv6vRv79NOafLF_WzQ-NCueSAtKVqPKuSrVXXetICX34XHo2S2mfJWmKq2cGtnXEKlI1NYR5ocl3tadeFG6vuvAJVYKYOGMdFxVI8hZyisi4FTBNzuUuiW3cOnzQgUY6wsGOiTvASTLJw_Lc7QCMnwuqsI7-7pmcQeuaoGuTb8rxfmDg6EWwdSVarLu4EN-WCfTJcV6SUdMS3odNB3QNhLK0RUGKGi-mAtQFuqI" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity International School, Noida
+                        </p>
+                    </div>
+                </div>
+                <!-- School 2 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity International School Saket"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLt2XP7RtCH3Js1TM9cdxftmHR00a4nWKlrppquRXbZ_HS86jAL06Nm0qcCl0-W6JBwEsDOT3YJF3_wyNlG1WJGiSdSkjGf1yKXSc9Sv1WK8I8v4-BDabIAlFyYIW3Z-YXJElpeYtROoRksHDEHt_GyQHyJd2ZEkvt2aVelWF5NpmrFbq9JaMmUTyBqwpXdgVDpGU8EL2PsDN6D9N2tNdj3nC_MbmvGZJtssEQ5hMM37HI4MPWC0jVCCVLw" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity International School, Saket
+                        </p>
+                    </div>
+                </div>
+                <!-- School 3 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity School Dubai"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLtku6SoK7BEK_XG9Y84QxQbk0lGL6XdMwbaMbMplVK-iUwZN5rjQv4ni-6YRlAOICQfWpVf1FD7lVI-Gm9KN2cT4GhiMhwf0Gtx9rGhOcu4WBiEBEAAHJpA6UE_SvG5Lctt51c2btkjOnSAb2lPg_KxOQU0RjSMWZgnTTKSB3YdREnQHNk8GjJYnhmS0Gbfyp1VIsqrdZILNFIp5Sgx0gOZzXzGYed3rJoC4ajmMfog5m4Rn3hnJNcz6A" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity School, Dubai</p>
+                    </div>
+                </div>
+                <!-- School 4 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity International School Amsterdam"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLuV8GkQDIEmQw_rSOHMAbd5Du7b4wXj1J8oMXwcrobFuLZJCeuu3LVzQe1UZyKMXQ6tfl6-AxlC0u_K_TvKC2wedNt8J8c16cPK7cpSa5cqoJ-HjG9tfApYjsrK4TPdwHyj42gQQbVqk61HAuzUgU1_J0NALec3gVrkYEmC5HbZiDD-QGNQB6x6-3F64nR318dzh2XmuHkt6s4quS9F9QE-Fo-fV4fyAIQjfLDXm9DpjQgY2YrlK8qXb_4" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity International School,
+                            Amsterdam</p>
+                    </div>
+                </div>
+                <!-- School 5 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity Abu Dhabi"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLtrdK4T4kjAfzAKE3gYdmh0unXnwXPL2jdO5-1UDBp-zgRg9Ue9M_62nv4LU-iFIOZ_p7z-Bgn9zCMgvNno3Ac7ZUo_A3UlyRDzfy9JSYLMNwLe70xIdzpl7GaDw_xjiAEFLZk4OhEjkfxaS7FOblB5Pr4zk7pLmMkKrWFJZqNTyiJlUOgDyo-W0g0SNiMLAnEmZ-UYSrMe-_TIvFbV5wsVS9FvmZkYQaGF2sGkOwuEi4UI4Hz8kIt6tCs" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity International School, Abu
+                            Dhabi</p>
+                    </div>
+                </div>
+                <!-- School 6 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity Early Learning Centre"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLu-CCSbkK2rOiTQk_dYaYYeo_opJYK6A8zmLTnsbO_mZg155Atu5z8d01tGa5U6G7iwf--okhdbbbGimzgughFVED85qwa3gnyc8cODsu8u3uBEBLnGEUnOz4sAy_1CZe9Vf8Xsy8yAyaLi_CbrdRfXER3pjATQ1jtPnxXdCKIAGRj532XnBqzQruscbyQ_q-XojegUVlliTdeF6eMJ0mgC-fwm1sq4HzU71s5b5tvEhMGeoj07vQyhadU" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity Early Learning Centre, Dubai
+                        </p>
+                    </div>
+                </div>
+                <!-- School 7 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity Global School Gurugram"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLuX2iUaoWUVDx4MCECZ1zZ8eCbWqLIcouk_JK8jWgVZ7rz2srC4g7NZu5ufVJ_NOGjgsDzqCaZz8MiOgf9uPFz8jr-qsyA5MDvdLIPuzwKhGicwqFwCvM3SVhdeH2W34SJPiSO42ZgDAZNnBNFagDU8A2faTvDJuIfwN6pjRo-lu5349hfaNwVhKjdyHwhxrpaXllFNoVnSeBSzoUBbNk7ysgpzP2UV4ge5oL09GIIW7iMbbMdYpzupk-Y" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity Global School, Gurugram</p>
+                    </div>
+                </div>
+                <!-- School 8 -->
+                <div class="bg-white group overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+                    <div class="aspect-video overflow-hidden">
+                        <img alt="Amity School Sharjah"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida/AP1WRLu1HcY5kndBhVN9aKo4LR_xAZYGg1R2yaVk1kQR_8V05d-6Gj0BLZHOtgN7z4wnIBpWvCkG7kYENsR7tZhnosKrfaQpfbHNnnTzqjx5VB1rfqFuzjRewfnHsqdO1iXkNo5XpGTanJLOecpyKLiEWZidxEk1UBeNA529E6kUpUIyWf2JsfGEtFAcmCdZAvW99bk-UJEmCuJ40uUk3FUPSaCdwZzvfQ9xKqbN73RAMXR2NjaeHFdhc8sqtg" />
+                    </div>
+                    <div class="p-4 border-t-4 border-heritage-navy">
+                        <p class="font-label-caps text-label-caps text-heritage-navy">Amity School, Sharjah</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Section -->
+    <footer
+        class="bg-surface dark:bg-surface-dim full-width py-8 border-t border-outline-variant transition-opacity opacity-80 hover:opacity-100">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center px-gutter w-full max-w-container-max mx-auto gap-4">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <span class="font-label-caps text-label-caps text-heritage-navy">AMITY EDUCATION GROUP</span>
+                <nav class="flex gap-6">
+                    <a class="font-body-md text-body-md text-text-muted hover:text-academic-gold transition-colors"
+                        href="#">Privacy Policy</a>
+                    <a class="font-body-md text-body-md text-text-muted hover:text-academic-gold transition-colors"
+                        href="#">Terms of Service</a>
+                    <a class="font-body-md text-body-md text-text-muted hover:text-academic-gold transition-colors"
+                        href="#">Contact Us</a>
+                </nav>
+            </div>
+            <div class="text-center md:text-right">
+                <p class="font-body-md text-body-md text-text-muted">Copyright @2022 Amity Education Foundation</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <button
+        class="fixed bottom-8 right-8 bg-academic-gold text-heritage-navy p-3 rounded-full shadow-lg transition-all duration-300 translate-y-24 opacity-0 z-40 hover:scale-110 active:scale-95"
+        id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <span class="material-symbols-outlined block">arrow_upward</span>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+
+
+
+
+
+
+        var swiper = new Swiper(".mySwiper", {
+            pagination: {
+                el: ".swiper-pagination",
+                type: "fraction",
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+
+
+
+
+
+
+
+
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        // Apply scroll reveal to section headings and campus cards
+        document.querySelectorAll('h2, .stat-card').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+
+        // Back to top button visibility
+        window.addEventListener('scroll', () => {
+            const btn = document.getElementById('back-to-top');
+            if (window.scrollY > 500) {
+                btn.classList.remove('translate-y-24', 'opacity-0');
+            } else {
+                btn.classList.add('translate-y-24', 'opacity-0');
+            }
+        });
+
+        // Smooth header shrinking
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+
+</html>
